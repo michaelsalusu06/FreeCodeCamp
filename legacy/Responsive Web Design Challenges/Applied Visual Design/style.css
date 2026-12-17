@@ -1,0 +1,211 @@
+/*
+h4 {
+      text-align: center;
+  }
+  p {
+      text-align: justify;
+  }
+
+width: 245px;
+height: 25px;
+ <p><em>Google was founded by Larry Page and Sergey Brin while they were 
+ <u>Ph.D. students</u> at 
+ <strong>Stanford University</strong></em>.</p>
+
+<h4><s>Google</s>Alphabet</h4>
+<hr>
+
+h4 {
+    text-align: center;
+    padding: 10px;
+    background-color: rgba(45, 45, 45, 0.1);
+font-size: 27px;
+
+#thumbnail
+  {
+     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+  }
+offset-x (how far to push the shadow horizontally from the element)
+offset-y (how far to push the shadow vertically from the element)
+blur-radius
+spread-radius
+color
+opacity: 0.7;
+
+text-transform: uppercase;
+Value	Result
+lowercase	"transform me"
+uppercase	"TRANSFORM ME"
+capitalize	"Transform Me"
+initial	Use the default value
+inherit	Use the text-transform value from the parent element
+none	Default: Use the original text
+
+font-size: 68px;
+font-weight: 800;
+line-height: 25px;
+
+a:hover
+  {
+    color: blue;
+  }
+
+  position: relative;
+  top: 15px;
+
+position: absolute;
+   top: 50px;
+   right: 50px;
+
+position: fixed;
+     top: 0px;
+     left: 0px;
+
+ #left {
+      float: left;
+      width: 50%;
+    }
+    #right {
+      float: right;
+      width: 40%;
+    }
+
+position: absolute;
+z-index: 2;
+
+margin: auto;
+background-color: hsl(120, 100%, 50%);
+background-color: hsl(180, 80%, 25%);
+background: linear-gradient(35deg, #CCFFFF, #FFCCCC);
+background: repeating-linear-gradient(
+      45deg,
+      yellow 0px,
+      yellow 40px,
+      black 40px,
+      black 80px
+    );
+
+background: url(https://cdn-media-1.freecodecamp.org/imgr/MJAkxbh.png);
+transform: scale(1.5);
+div:hover
+  {
+    transform: scale(1.1);
+  }
+
+transform: skewX(24deg);
+transform: skewY(-10deg);
+box-shadow: 25px 10px 0px 0px blue;
+
+ background-color: transparent;
+    border-radius: 50%;
+    box-shadow: 25px 10px 0px 0px blue;
+
+.heart {
+    position: absolute;
+    margin: auto;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: pink;
+    height: 50px;
+    width: 50px;
+    transform: rotate(-45deg);
+  }
+  .heart::after {
+    background-color: pink;
+    content: "";
+    border-radius: 50%;
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 0px;
+    left: 25px;
+  }
+  .heart::before {
+    content: "";
+    background-color: pink;
+    border-radius: 50%;
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: -25px;
+    left: 0px;
+  }
+
+#rect {
+     animation-name: rainbow;
+     animation-duration: 4s;
+  }
+
+  @keyframes rainbow
+  {
+    0%
+    {
+      background-color: blue;
+    }
+
+    50%
+    {
+      background-color: green;
+    }
+
+    100%
+    {
+      background-color: yellow;
+    }
+  }
+
+button:hover {
+    animation-name: background-color;
+    animation-duration: 500ms;
+  }
+
+  @keyframes background-color
+  {
+    100%
+    {
+      background-color: #4791d0;
+    }
+  }
+
+animation-fill-mode: forwards;
+ @keyframes rainbow {
+    0% {
+      background-color: blue;
+      top: 0px;
+      left: 0px;
+    }
+    50% {
+      background-color: green;
+      top: 50px;
+      left: 25px;
+    }
+    100% {
+      background-color: yellow;
+      top: 0px;
+      left: -25px;
+
+    }
+  }
+
+@keyframes fade {
+    50% {
+      left: 60%;
+      opacity: 0.1;
+    }
+  }
+
+animation-iteration-count: infinite;
+#ball1 {
+    left:27%;
+    animation-timing-function: linear;
+  }
+  #ball2 {
+    left:56%;
+    animation-timing-function: ease-out;
+  }
+
+cubic-bezier(0.25, 0.25, 0.75, 0.75);
+
+*/
